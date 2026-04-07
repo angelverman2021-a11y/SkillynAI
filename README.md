@@ -4,6 +4,8 @@
 
 > Because Every Student Deserves a Fair Shot at Their Dream Job
 
+**Live Demo:** [https://skillynai.onrender.com](https://skillynai.onrender.com)
+
 ---
 
 ## Overview
